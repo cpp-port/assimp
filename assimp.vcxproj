@@ -1277,4 +1277,5 @@
   </Target>
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
+  <Import Project="$(MSBuildThisFileDirectory)..\..\..\operating_system\operating_system-windows\PortStorage.targets" />
 </Project>
