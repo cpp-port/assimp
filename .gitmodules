@@ -1,4 +1,0 @@
-[submodule "assimp"]
-	path = assimp
-	url = ../../assimp/assimp
-	branch = master
