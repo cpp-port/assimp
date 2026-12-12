@@ -1,0 +1,24 @@
+# ninja log v6
+1087	1240	8185712570058541	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-install	fbb4bd74b7622027
+3	104	8185707410722840	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-download	67222fbb150b8759
+908	1087	8185712566782226	C:/Users/camilo/code/main/port/graphics3d/assimp/build/windows-release/install/bin/assimp.dll	a4aee23cea8076e9
+908	1087	8185712566782226	C:/Users/camilo/code/main/port/graphics3d/assimp/build/windows-release/install/lib/assimp.lib	a4aee23cea8076e9
+1381	1470	8185712572358751	C:/Users/camilo/code/main/port/graphics3d/assimp/build/windows-release/CMakeFiles/assimp_build-complete	582ccea2bc98a65c
+1381	1470	8185712572358751	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-done	582ccea2bc98a65c
+1381	1470	8185712572358751	CMakeFiles/assimp_build-complete	582ccea2bc98a65c
+1250	1326	8185712570188184	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-stage_outputs	553bbd057902f30c
+3	908	8185712566722149	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-configure	d173e4dfb59e4241
+908	1087	8185712566782226	install/bin/assimp.dll	a4aee23cea8076e9
+104	175	8185707411426695	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-update	7f53b11f866d2f1f
+5	74	8185705082180445	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-mkdir	5d2bd9380cf75824
+1240	1381	8185712570098432	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-stage_headers	f789554fb3827094
+175	254	8185707412223302	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-patch	937cbfba36994e5e
+2	210	8185712600236144	C:/Users/camilo/code/main/port/graphics3d/assimp/build/windows-release/cmake_install.cmake	d6b1d2c90655f756
+908	1087	8185712566782226	install/lib/assimp.lib	a4aee23cea8076e9
+908	1087	8185712566782226	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-build	a4aee23cea8076e9
+2	210	8185712600306978	build.ninja	d6b1d2c90655f756
+3	85	8185712601159021	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-stage_headers	f789554fb3827094
+13	85	8185712601259044	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-stage_outputs	553bbd057902f30c
+85	177	8185712602845658	CMakeFiles/assimp_build-complete	582ccea2bc98a65c
+85	177	8185712602845658	C:/Users/camilo/code/operating_system/external_build/.build/assimp/msvc/x64/Release/formula/src/assimp_build-stamp/assimp_build-done	582ccea2bc98a65c
+85	177	8185712602845658	C:/Users/camilo/code/main/port/graphics3d/assimp/build/windows-release/CMakeFiles/assimp_build-complete	582ccea2bc98a65c
